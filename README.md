@@ -38,9 +38,7 @@ Sample items include:
 - Black Forest Ham  
 - Veggie Delite Salad  
 - Multigrain & Italian Bread  
-- Spinach and Tomatoes  
-
-📄 Full dataset included in: [`Project_SUBWAY_DATASET.pdf`](./data/Project_SUBWAY_DATASET.pdf)  
+- Spinach and Tomatoes   
 
 ---
 
